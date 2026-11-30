@@ -86,3 +86,7 @@ This manifest is maintained by Hotkey Capture. Screenshots represent visible sha
   - Image: `files/CapturedFile_018_20261130_194715/CapturedFile_018_20261130_194715.png`
   - Scroll: `mouse_wheel`; fallback: `page_down`; wheel amount: `960`; capture mode: `editor_region`
   - Stitching: `code_edge_alignment_v1`; unmatched transitions: `4`
+- **CapturedFile_019_20261130_195800.png** — 3 viewport(s), 1700×2724 px, status: `complete`
+  - Image: `files/CapturedFile_019_20261130_195800/CapturedFile_019_20261130_195800.png`
+  - Scroll: `mouse_wheel`; fallback: `page_down`; wheel amount: `960`; capture mode: `editor_region`
+  - Stitching: `code_edge_alignment_v1`; unmatched transitions: `2`
