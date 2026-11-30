@@ -1,0 +1,57 @@
+{
+  "file_name": "CapturedFile_010_20261130_193949.png",
+  "directory": "files/CapturedFile_010_20261130_193949",
+  "image": "files/CapturedFile_010_20261130_193949/CapturedFile_010_20261130_193949.png",
+  "pages_directory": "files/CapturedFile_010_20261130_193949/pages",
+  "page_count": 3,
+  "image_width": 1700,
+  "image_height": 2724,
+  "parts": [],
+  "scroll_mode": "mouse_wheel",
+  "fallback_mode": "page_down",
+  "wheel_delta": 960,
+  "capture_mode": "editor_region",
+  "capture_region": {
+    "left": 97,
+    "top": -1016,
+    "width": 1700,
+    "height": 908
+  },
+  "scroll_input_region": {
+    "left": 97,
+    "top": -1016,
+    "width": 1700,
+    "height": 908
+  },
+  "composite_scope": "scroll_input_region",
+  "stitching": {
+    "method": "code_edge_alignment_v1",
+    "overlaps_removed_pixels": [
+      0,
+      0
+    ],
+    "transitions": [
+      {
+        "transition": 1,
+        "matched": false,
+        "reason": "low_alignment_confidence",
+        "confidence_error": 0.628,
+        "edge_pixels": 55424
+      },
+      {
+        "transition": 2,
+        "matched": false,
+        "reason": "low_alignment_confidence",
+        "confidence_error": 0.5327,
+        "edge_pixels": 70400
+      }
+    ],
+    "unmatched_transitions": [
+      1,
+      2
+    ]
+  },
+  "scroll_delay_seconds": 0.3,
+  "status": "complete",
+  "captured_at": "2026-11-30T19:39:55+05:30"
+}
