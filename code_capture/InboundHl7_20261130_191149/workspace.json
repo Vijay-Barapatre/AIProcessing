@@ -2017,6 +2017,81 @@
       "scroll_delay_seconds": 0.3,
       "status": "complete",
       "captured_at": "2026-11-30T20:19:00+05:30"
+    },
+    {
+      "file_name": "CapturedFile_024_20261130_201952.png",
+      "directory": "files/CapturedFile_024_20261130_201952",
+      "image": "files/CapturedFile_024_20261130_201952/CapturedFile_024_20261130_201952.png",
+      "pages_directory": "files/CapturedFile_024_20261130_201952/pages",
+      "page_count": 5,
+      "image_width": 1700,
+      "image_height": 4540,
+      "parts": [],
+      "scroll_mode": "mouse_wheel",
+      "fallback_mode": "page_down",
+      "wheel_delta": 960,
+      "capture_mode": "editor_region",
+      "capture_region": {
+        "left": 97,
+        "top": -1016,
+        "width": 1700,
+        "height": 908
+      },
+      "scroll_input_region": {
+        "left": 97,
+        "top": -1016,
+        "width": 1700,
+        "height": 908
+      },
+      "composite_scope": "scroll_input_region",
+      "stitching": {
+        "method": "code_edge_alignment_v1",
+        "overlaps_removed_pixels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "transitions": [
+          {
+            "transition": 1,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6351,
+            "edge_pixels": 35189
+          },
+          {
+            "transition": 2,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6165,
+            "edge_pixels": 33477
+          },
+          {
+            "transition": 3,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.5984,
+            "edge_pixels": 30930
+          },
+          {
+            "transition": 4,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6647,
+            "edge_pixels": 46954
+          }
+        ],
+        "unmatched_transitions": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "scroll_delay_seconds": 0.3,
+      "status": "complete",
+      "captured_at": "2026-11-30T20:20:00+05:30"
     }
   ]
 }
