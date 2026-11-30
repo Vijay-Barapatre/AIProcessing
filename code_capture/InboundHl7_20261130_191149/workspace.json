@@ -2215,6 +2215,165 @@
       "scroll_delay_seconds": 0.3,
       "status": "complete",
       "captured_at": "2026-11-30T20:20:49+05:30"
+    },
+    {
+      "file_name": "CapturedFile_027_20261130_202112.png",
+      "directory": "files/CapturedFile_027_20261130_202112",
+      "image": "files/CapturedFile_027_20261130_202112/CapturedFile_027_20261130_202112_part01of02.png",
+      "pages_directory": "files/CapturedFile_027_20261130_202112/pages",
+      "page_count": 14,
+      "image_width": 1700,
+      "image_height": 12712,
+      "parts": [
+        "files/CapturedFile_027_20261130_202112/CapturedFile_027_20261130_202112_part01of02.png",
+        "files/CapturedFile_027_20261130_202112/CapturedFile_027_20261130_202112_part02of02.png"
+      ],
+      "scroll_mode": "mouse_wheel",
+      "fallback_mode": "page_down",
+      "wheel_delta": 960,
+      "capture_mode": "editor_region",
+      "capture_region": {
+        "left": 97,
+        "top": -1016,
+        "width": 1700,
+        "height": 908
+      },
+      "scroll_input_region": {
+        "left": 97,
+        "top": -1016,
+        "width": 1700,
+        "height": 908
+      },
+      "composite_scope": "scroll_input_region",
+      "stitching": {
+        "method": "code_edge_alignment_v1",
+        "overlaps_removed_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "transitions": [
+          {
+            "transition": 1,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.547,
+            "edge_pixels": 44556
+          },
+          {
+            "transition": 2,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6623,
+            "edge_pixels": 39841
+          },
+          {
+            "transition": 3,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.5221,
+            "edge_pixels": 41628
+          },
+          {
+            "transition": 4,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.659,
+            "edge_pixels": 34573
+          },
+          {
+            "transition": 5,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.631,
+            "edge_pixels": 78194
+          },
+          {
+            "transition": 6,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6446,
+            "edge_pixels": 30074
+          },
+          {
+            "transition": 7,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.5568,
+            "edge_pixels": 79594
+          },
+          {
+            "transition": 8,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.4969,
+            "edge_pixels": 76299
+          },
+          {
+            "transition": 9,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.5463,
+            "edge_pixels": 39495
+          },
+          {
+            "transition": 10,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6664,
+            "edge_pixels": 101389
+          },
+          {
+            "transition": 11,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6383,
+            "edge_pixels": 34408
+          },
+          {
+            "transition": 12,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.6665,
+            "edge_pixels": 55726
+          },
+          {
+            "transition": 13,
+            "matched": false,
+            "reason": "low_alignment_confidence",
+            "confidence_error": 0.4828,
+            "edge_pixels": 31164
+          }
+        ],
+        "unmatched_transitions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "scroll_delay_seconds": 0.3,
+      "status": "complete",
+      "captured_at": "2026-11-30T20:21:33+05:30"
     }
   ]
 }

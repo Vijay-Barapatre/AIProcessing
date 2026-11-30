@@ -1,0 +1,22 @@
+{
+  "total_width": 1700,
+  "total_height": 12712,
+  "parts": [
+    {
+      "part": 1,
+      "file": "CapturedFile_027_20261130_202112_part01of02.png",
+      "y_start": 0,
+      "y_end": 8000,
+      "width": 1700,
+      "height": 8000
+    },
+    {
+      "part": 2,
+      "file": "CapturedFile_027_20261130_202112_part02of02.png",
+      "y_start": 7960,
+      "y_end": 12712,
+      "width": 1700,
+      "height": 4752
+    }
+  ]
+}
