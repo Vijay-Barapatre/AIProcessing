@@ -1,0 +1,20 @@
+# Code Capture Project: InboundHl7
+
+- Created: 2026-11-30T19:11:49+05:30
+- Capture target: Zoom Meeting
+- Process: Zoom.exe
+- PID: 18780
+- Monitor: 1 (1920×1200) at (0, 0)
+- Capture region: 1700×908 at (97, -1016) (monitor-relative: 97, 64)
+
+## Files captured
+
+Captured files are listed below.
+
+## Notes
+
+This manifest is maintained by Hotkey Capture. Screenshots represent visible shared-screen content only.
+- **CapturedFile_001_20261130_191335.png** — 19 viewport(s), 1700×16345 px, status: `complete`
+  - Image: `files/CapturedFile_001_20261130_191335/CapturedFile_001_20261130_191335_part01of03.png`
+  - Scroll: `mouse_wheel`; fallback: `page_down`; wheel amount: `960`; capture mode: `editor_region`
+  - Stitching: `code_edge_alignment_v1`; unmatched transitions: `17`

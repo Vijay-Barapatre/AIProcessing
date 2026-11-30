@@ -7,8 +7,8 @@
   "target": {
     "title": "Zoom Meeting",
     "process_name": "Zoom.exe",
-    "pid": 23468,
-    "hwnd": 266810
+    "pid": 18780,
+    "hwnd": 132934
   },
   "monitor": {
     "index": 2,
@@ -53,7 +53,7 @@
       "height": 914
     }
   },
-  "step": "files_captured",
+  "step": "region_reselection_required",
   "completed_files": [
     {
       "file_name": "CapturedFile_001_20261127_235204.png",
@@ -4134,5 +4134,5 @@
       "captured_at": "2026-11-28T00:57:07+05:30"
     }
   ],
-  "last_resumed_at": "2026-11-28T00:01:00+05:30"
+  "last_resumed_at": "2026-11-30T19:11:33+05:30"
 }
