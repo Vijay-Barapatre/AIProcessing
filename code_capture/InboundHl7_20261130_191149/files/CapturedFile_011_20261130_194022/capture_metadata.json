@@ -1,0 +1,84 @@
+{
+  "file_name": "CapturedFile_011_20261130_194022.png",
+  "directory": "files/CapturedFile_011_20261130_194022",
+  "image": "files/CapturedFile_011_20261130_194022/CapturedFile_011_20261130_194022.png",
+  "pages_directory": "files/CapturedFile_011_20261130_194022/pages",
+  "page_count": 6,
+  "image_width": 1700,
+  "image_height": 5448,
+  "parts": [],
+  "scroll_mode": "mouse_wheel",
+  "fallback_mode": "page_down",
+  "wheel_delta": 960,
+  "capture_mode": "editor_region",
+  "capture_region": {
+    "left": 97,
+    "top": -1016,
+    "width": 1700,
+    "height": 908
+  },
+  "scroll_input_region": {
+    "left": 97,
+    "top": -1016,
+    "width": 1700,
+    "height": 908
+  },
+  "composite_scope": "scroll_input_region",
+  "stitching": {
+    "method": "code_edge_alignment_v1",
+    "overlaps_removed_pixels": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "transitions": [
+      {
+        "transition": 1,
+        "matched": false,
+        "reason": "low_alignment_confidence",
+        "confidence_error": 0.5301,
+        "edge_pixels": 38679
+      },
+      {
+        "transition": 2,
+        "matched": false,
+        "reason": "low_alignment_confidence",
+        "confidence_error": 0.5825,
+        "edge_pixels": 59262
+      },
+      {
+        "transition": 3,
+        "matched": false,
+        "reason": "low_alignment_confidence",
+        "confidence_error": 0.6494,
+        "edge_pixels": 36165
+      },
+      {
+        "transition": 4,
+        "matched": false,
+        "reason": "low_alignment_confidence",
+        "confidence_error": 0.5037,
+        "edge_pixels": 43848
+      },
+      {
+        "transition": 5,
+        "matched": false,
+        "reason": "low_alignment_confidence",
+        "confidence_error": 0.7363,
+        "edge_pixels": 58602
+      }
+    ],
+    "unmatched_transitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "scroll_delay_seconds": 0.3,
+  "status": "complete",
+  "captured_at": "2026-11-30T19:40:32+05:30"
+}
