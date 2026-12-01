@@ -1,0 +1,30 @@
+{
+  "total_width": 1700,
+  "total_height": 20884,
+  "parts": [
+    {
+      "part": 1,
+      "file": "CapturedFile_031_20261201_101804_part01of03.png",
+      "y_start": 0,
+      "y_end": 8000,
+      "width": 1700,
+      "height": 8000
+    },
+    {
+      "part": 2,
+      "file": "CapturedFile_031_20261201_101804_part02of03.png",
+      "y_start": 7960,
+      "y_end": 15960,
+      "width": 1700,
+      "height": 8000
+    },
+    {
+      "part": 3,
+      "file": "CapturedFile_031_20261201_101804_part03of03.png",
+      "y_start": 15920,
+      "y_end": 20884,
+      "width": 1700,
+      "height": 4964
+    }
+  ]
+}
